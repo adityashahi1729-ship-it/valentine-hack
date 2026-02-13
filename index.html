@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commit to Me | Valentine Hack</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --heart-pink: #ff4d6d;
+            --code-green: #7ee787;
+            --text-main: #c9d1d9;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .header {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: var(--heart-pink);
+            font-weight: bold;
+        }
+
+        .code-block {
+            line-height: 1.6;
+        }
+
+        .keyword { color: #ff7b72; }
+        .string { color: #a5d6ff; }
+        .comment { color: #8b949e; }
+        .function { color: #d2a8ff; }
+
+        .btn-commit {
+            margin-top: 30px;
+            background: var(--heart-pink);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s;
+            width: 100%;
+        }
+
+        .btn-commit:hover {
+            transform: scale(1.05);
+            background: #ff758f;
+        }
+
+        #status-msg {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: var(--code-green);
+        }
+
+        /* Heart Animation */
+        .heart {
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        Looking for someone??? <span class="heart">❤️</span>
+    </div>
+
+    <div class="code-block">
+        <span class="comment">// Error: Valentine Not Found</span><br>
+        <span class="keyword">const</span> <span class="function">candidate</span> = {<br>
+        &nbsp;&nbsp;name: <span class="string">Aditya Shahi</span><br>
+        &nbsp;&nbsp;college: <span class="string">IIIT Ranchi</span><br>
+        &nbsp;&nbsp;skills: [<span class="string">Can cook</span>, <span class="string">Great Man</span><span class="string"></span>]<br>
+        <!-- &nbsp;&nbsp;features: [<span class="string">"No Console Errors"</span>, <span class="string">"Dark Mode Lover"</span>],<br> -->
+        &nbsp;&nbsp;status: <span class="string">Ready to Merge</span><br>
+        };<br><br>
+
+        <span class="keyword">if</span> (You are single) {<br>
+        &nbsp;&nbsp;<span class="function">console.log</span>(<span class="string">"So am i..."</span>);<br>
+        }
+    </div>
+
+    <button class="btn-commit" onclick="deployLove()">Will you be my Valentine?</button>
+    <div id="status-msg"></div>
+</div>
+
+<script>
+    function deployLove() {
+        const msg = document.getElementById('status-msg');
+        msg.innerText = ">> Request Pushed! Response pending (ETA: 14th Feb)...";
+        
+        // Add a little surprise console log for judges
+        console.log("%c SUCCESS: Charm deployed with 0 bugs! ", "background: #222; color: #ff4d6d; font-size: 20px;");
+    }
+</script>
+
+</body>
+</html>
